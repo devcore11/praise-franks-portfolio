@@ -1,4 +1,21 @@
 window.videoProjects = [
+    {
+    title: 'Talking Head Edit | Premiere Pro & After Effects',
+
+    description:
+      'A talking head edit featuring dynamic captions, sound design, transitions, and motion graphics.',
+    skills: [
+      'Adobe Premiere Pro',
+      'Adobe After Effects',
+      'Motion Graphics',
+      'Dynamic Captions',
+      'Sound Design',
+      'Transitions',
+    ],
+
+    video: 'tvWo-4wn3Gk',
+    published: '2026-12-02',
+  },
   {
     title: 'Short-Form Edit | Premiere Pro & After Effects',
 
